@@ -1,0 +1,24 @@
+@EmployeeManagement_HostAddress = http://localhost:5043/api
+@Docker_hostAddress = http://locahost:8080
+
+GET {{EmployeeManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{EmployeeManagement_HostAddress}}/employee
+
+###
+
+POST {{{{EmployeeManagement_HostAddress}}}}/employee
+Content-Type: application/json
+Accept: application/json
+
+{
+    "Name": "Mohamad",
+    "Description": "employee",
+    "Position": "SE",
+    "Salary": 1300
+}
+
+###
